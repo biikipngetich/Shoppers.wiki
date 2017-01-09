@@ -1,6 +1,3 @@
-
-<!DOCTYPE html>
-<html lang="en">
   <head>
     <meta charset="utf-8">
     <title>Twitter Bootstrap shopping cart</title>
@@ -79,10 +76,6 @@ Lower Header Section
 	</div>
 </div>
 </header>
-
-<!--
-Navigation Bar Section 
--->
 <div class="navbar">
 	  <div class="navbar-inner">
 		<div class="container">
@@ -128,9 +121,6 @@ Navigation Bar Section
 		</div>
 	  </div>
 	</div>
-<!-- 
-Body Section 
--->
 	<div class="row">
 <div id="sidebar" class="span3">
 <div class="well well-small">
@@ -484,9 +474,6 @@ Body Section
 </div>
 </div>
 </div>
-<!-- 
-Clients 
--->
 <section class="our_client">
 	<hr class="soften"/>
 	<h4 class="title cntr"><span class="text">Manufactures</span></h4>
