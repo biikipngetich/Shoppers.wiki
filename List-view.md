@@ -515,16 +515,9 @@ Footer
 <a href="#">MANUFACTURERS</a><br>
 <a href="#">SUPPLIERS</a> <br/>
  </div>
- <div class="span6">
-<h5>The standard chunk of Lorem</h5>
-The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for
- those interested. Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et 
- Malorum" by Cicero are also reproduced in their exact original form, 
-accompanied by English versions from the 1914 translation by H. Rackham.
- </div>
  </div>
 </footer>
-</div><!-- /container -->
+</div>
 
 <div class="copyright">
 <div class="container">
@@ -535,15 +528,7 @@ accompanied by English versions from the 1914 translation by H. Rackham.
 		<a href="#"><img src="assets/img/visa.png" alt="payment"></a>
 		<a href="#"><img src="assets/img/disc.png" alt="payment"></a>
 	</p>
-	<span>Copyright &copy; 2013<br> bootstrap ecommerce shopping template</span>
 </div>
 </div>
-<a href="#" class="gotop"><i class="icon-double-angle-up"></i></a>
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="assets/js/jquery.js"></script>
-	<script src="assets/js/bootstrap.min.js"></script>
-	<script src="assets/js/jquery.easing-1.3.min.js"></script>
-    <script src="assets/js/jquery.scrollTo-1.4.3.1-min.js"></script>
-    <script src="assets/js/shop.js"></script>
   </body>
 </html>
